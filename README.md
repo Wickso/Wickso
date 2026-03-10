@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+✏️ Interested in systems programming, graphics and data.
+
+🌱 Studying a bachelor of computer science majoring in:
+  - Algorithms and Computing  
+  - Data Science and Artificial Intelligence
+
+🔭 Currently working on BifrostEngine and exploring Data Engineering techniques and methods.  
+
+Please view any pinned repositories as portfolio projects!
+
 <!--
 **Wickso/Wickso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
